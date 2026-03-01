@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Lim Shau Hong | Portfolio",
-  description: "Software Engineer portfolio of Lim Shau Hong",
+  title: "John Doe | Portfolio",
+  description: "Software Engineer portfolio of John Doe",
 };
 
 export default function RootLayout({ children }) {
